@@ -1,0 +1,20 @@
+    .demo {
+      display: grid;
+      gap: 16px;
+      margin-top: 64px;
+      font-size: clamp(24px, 4vw, 40px);
+      font-weight: 600;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
+    .demo > div {
+      min-height: 1.5em;
+      text-align: start;
+    }
+
+    .typing-cursor {
+      margin-inline-start: 2px;
+      font-weight: 300;
+      user-select: none;
+    }
